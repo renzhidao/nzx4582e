@@ -1,6 +1,18 @@
 {
   "messages": [
     {
+      "id": "7be6253f-cda1-44f7-82e6-9ecd29cfa181",
+      "fromName": "msprvs1=20792RJwb4r9Q=bounces-280172-399",
+      "fromEmail": "msprvs1=20792rjwb4r9q=bounces-280172-399@bounce1.cloudflare.com",
+      "toEmail": "github@1od.dpdns.org",
+      "subject": "In Vegas December 1-3? Join Cloudflare's Region: Earth",
+      "preview": "In Vegas December 1-3? Join Cloudflare's Region: Earth Hands-on workshops, Expert Bar, daily happy hours and a night at Brooklyn Bowl. LAS V",
+      "textBody": "In Vegas December 1-3? Join Cloudflare's Region: Earth Hands-on workshops, Expert Bar, daily happy hours and a night at Brooklyn Bowl. LAS VEGAS · DEC 1–3 Region: Earth It’s better outside. Heading to Las Vegas this December? Join Cloudflare’s Region: Earth, at Category 10, December 1–3. Build something new, talk through your next project with our experts, or catch up with the community over a drink. Here’s what’s happening: Expert Bar and architecture meetings Bring your questions or dig into a specific workload with Cloudflare experts for 1:1 hands-on support, plus made-to-order lunch. Build It workshops Get hands-on with AI workspaces, Cloudflare Sandboxes, durable AI agents, and deploying vibe-coded apps. Bring your laptop; we’ll help you get building. Daily happy hours Meet fellow builders and reconnect with peers, 5:00–7:30 PM with food, drinks, live bands, DJs and daily swag drops. Admit one Wed, Dec 2 After Dark Join us at Brooklyn Bowl on Wednesday, December 2, 7:00–10:30 PM, for bowling, music, food, and drinks, featuring a performance by Steve Aoki. Where Brooklyn Bowl When 7:00–10:30 PM Register to reserve your sessions, sign up for After Dark, or request an architecture meeting. Explore the schedule and register → See you in Vegas. The Cloudflare Team Region: Earth · Las Vegas · Dec 1–3 Copyright © 2026 Cloudflare, Inc. 101‌ Townsend Street, San‌ Francisco, CA‌ 94107 cloudflare.com · Privacy policy · Unsubscribe LinkedIn · X · Instagram",
+      "receivedAt": "2026-11-28T13:56:13.247Z",
+      "isRead": false,
+      "lane": "CATCHLY"
+    },
+    {
       "id": "d99fc06e-73a7-419e-a0d3-458be2907122",
       "fromName": "b1aujn2d6mtxzmpkwldms5m6psdqucfal4lr5mc2lqkqhrtft7eq",
       "fromEmail": "b1aujn2d6mtxzmpkwldms5m6psdqucfal4lr5mc2lqkqhrtft7eq@cf-bounce.notify.cloudflare.com",
