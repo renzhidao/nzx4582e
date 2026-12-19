@@ -1,6 +1,18 @@
 {
   "messages": [
     {
+      "id": "6d1bc7bf-4ca6-48ee-89f6-4033017755d9",
+      "fromName": "postmaster",
+      "fromEmail": "postmaster@cioeu143803.mail.arena.ai",
+      "toEmail": "github@1od.dpdns.org",
+      "subject": "Introducing the Arena API",
+      "preview": "Your favorite AI models, one API. Get 2x usage credits on purchases up to $250 for a limited time.\n\nYour favorite AI models, one API. Get 2x",
+      "textBody": "Your favorite AI models, one API. Get 2x usage credits on purchases up to $250 for a limited time.\n\nYour favorite AI models, one API. Get 2x usage credits on purchases up to $250 for a limited time\n\nAny model, any harness, one API\n\nYou know Arena as the place to explore the best AI models. Now you can build with them, too.\n\nToday we're launching the Arena API. Access top AI models from Anthropic, OpenAI, Google, DeepSeek, and more through a single API.\n\nWith the Arena API, you'll get:\n\n- Access to top models with one account and one API key\n- Provider pricing with no markup or added fees\n- Easy setup for Claude Code, Codex, OpenCode, and Pi\n- Works with any OpenAI- or Anthropic-compatible clients\n\nGet started for free: https://platform.arena.ai/signup?utm_source=email&utm_medium=optin&utm_campaign=api-launch&utm_content=get-started\n\nFor a limited time, get 2x usage credits on purchases up to $250. Get connected in minutes and make your first $250 go twice as far.\n\nHappy building,\nThe Arena Team\n\n--\nArena Intelligence, Inc., 2261 Market St., Ste 85064, San Francisco, CA 94114-1612\nManage preferences: https://track.customer.io/manage_subscription_preferences/dgT41gwDAJTx7waT8e8GAaKMhWOHMJbZ2DLbfF1OKQ==?sig=b676e00fee9453d2c4c4fc9ac99e5669\nUnsubscribe: https://track.customer.io/unsubscribe/dgT41gwDAJTx7waT8e8GAaKMhWOHMJbZ2DLbfF1OKQ==?sig=b676e00fee9453d2c4c4fc9ac99e5669",
+      "receivedAt": "2026-12-19T04:18:03.113Z",
+      "isRead": false,
+      "lane": "CATCHLY"
+    },
+    {
       "id": "63324e81-a45a-486b-98ee-5c023e46fe17",
       "fromName": "b1aukg5nxhbeqqgwjbuobdqikq6jqbh4enmiv7sbhaymontpgmia",
       "fromEmail": "b1aukg5nxhbeqqgwjbuobdqikq6jqbh4enmiv7sbhaymontpgmia@cf-bounce.notify.cloudflare.com",
