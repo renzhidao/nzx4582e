@@ -1,6 +1,19 @@
 {
   "messages": [
     {
+      "id": "63324e81-a45a-486b-98ee-5c023e46fe17",
+      "fromName": "b1aukg5nxhbeqqgwjbuobdqikq6jqbh4enmiv7sbhaymontpgmia",
+      "fromEmail": "b1aukg5nxhbeqqgwjbuobdqikq6jqbh4enmiv7sbhaymontpgmia@cf-bounce.notify.cloudflare.com",
+      "toEmail": "github@1od.dpdns.org",
+      "subject": "Updates to our Terms and Privacy Policy",
+      "preview": "We’re emailing to let you know that we are updating our standard Enterprise Subscription Agreement (“ESA”), Self-Serve Subscription Agreemen",
+      "textBody": "We’re emailing to let you know that we are updating our standard Enterprise Subscription Agreement (“ESA”), Self-Serve Subscription Agreement (“SSA”), and Privacy Policy. These changes won’t affect the way you use Cloudflare, and they don’t change our privacy commitments to you or how we handle your personal data, but they should help make it easier for you to understand what to expect from Cloudflare — and what we expect from you — as you use our services. \n\nThe updated ESA, SSA, and Privacy Policy will take effect on January 15, 2027. You can read more about why we made these changes in our blog post here [https://blog.cloudflare.com/terms-and-privacy-policy-update]. You can review the updated ESA here [https://www.cloudflare.com/enterpriseterms-update/], the updated SSA here [https://www.cloudflare.com/terms-update/], and the updated Privacy Policy here [https://www.cloudflare.com/privacypolicy-update/]. \n\nThank you for being a Cloudflare customer! \n\nCopyright © 2026 Cloudflare, Inc.\n101 Townsend Street, San Francisco, CA 94107\n\nwww.cloudflare.com | Community: https://community.cloudflare.com/",
+      "htmlBody": "<!--\r\n  src/lib/email-layout.html - Cloudflare transactional email wrapper layout.\r\n  Single source of truth: imported by all three bundlers (Worker, Vite, Vitest).\r\n  To update the email design, edit this file only - all three bundlers pick it up automatically:\r\n    - Worker (wrangler/esbuild): Text rule in wrangler.jsonc, imported by template-parser.ts\r\n    - Frontend (Vite): ?raw import in CreatePreviewPane.tsx via ~src alias\r\n    - Tests (Vitest): rawHtmlPlugin in vitest.config.mts\r\n\r\n  Upstream: cloudflare/devtools/cfps templates/reference/2026-baseline.html\r\n  (head, header, footer and Gmail spacer copied verbatim; sample content removed).\r\n  Must pass CFPS templates/pkg/template/catalog_design_test.go.\r\n\r\n  LiquidJS output placeholders (named without braces here so this comment is not rendered):\r\n    - body_modules   - module rows from buildBodyModules() in shared/email-body-modules.ts\r\n    - email_subject  - injected into <title> and the header headline div;\r\n                       HTML-escaped by renderEmailLayout() before injection\r\n    - email_preheader - hidden inbox preview markup from previewTextMarkup();\r\n                        its text is HTML-escaped, or omitted for direct templates\r\n    - current_year   - footer copyright year",
+      "receivedAt": "2026-12-19T00:36:13.850Z",
+      "isRead": false,
+      "lane": "CATCHLY"
+    },
+    {
       "id": "f4cb536b-0c5e-4385-b377-7eb6ec96cf10",
       "fromName": "postmaster",
       "fromEmail": "postmaster@cioeu143803.mail.arena.ai",
